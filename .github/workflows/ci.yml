@@ -1,0 +1,12 @@
+name: Python CI Workflow
+
+on: workflow_dispatch
+
+jobs:
+    hello:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Install dependencies
+              run: uv sync
+            - name: Run tests
+              run: uv run pytest
